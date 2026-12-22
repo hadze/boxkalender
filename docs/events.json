@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:11+00:00",
+ "updated": "2026-12-22T22:18+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -7,7 +7,7 @@
  },
  "status": {
   "babv": {
-   "ok": true
+   "ok": false
   },
   "web": {
    "ok": false
@@ -111,6 +111,38 @@
    "lon": 10.159
   },
   {
+   "id": "web:2027-01-16:boxen live profi fightnight",
+   "start": "2027-01-16",
+   "end": null,
+   "time": "18:00",
+   "title": "Boxen Live Profi Fightnight",
+   "kind": "Profi-Kampfabend",
+   "type": "profi",
+   "venue": "Zoo-Gesellschaftshaus",
+   "city": "Frankfurt am Main",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.boxsport-harz.de/",
+   "lat": 50.1106,
+   "lon": 8.6821
+  },
+  {
+   "id": "web:2027-01-23:champions fight night",
+   "start": "2027-01-23",
+   "end": null,
+   "time": "18:00",
+   "title": "Champions Fight Night",
+   "kind": "Profi-Gala mit Robin Krasniqi",
+   "type": "profi",
+   "venue": "BMW Park",
+   "city": "München",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.eventim.de/city/muenchen-11/sport-3/",
+   "lat": 48.1372,
+   "lon": 11.5756
+  },
+  {
    "id": "babv:27-BABV-Tagung 27:2027-01-24",
    "start": "2027-01-24",
    "end": null,
@@ -143,6 +175,38 @@
    "lon": 11.1341
   },
   {
+   "id": "web:2027-02-13:max-schmeling-gedenk-fight",
+   "start": "2027-02-13",
+   "end": null,
+   "time": null,
+   "title": "Max-Schmeling-Gedenk-Fight",
+   "kind": "Amateurboxen, Halle noch offen",
+   "type": "kampf",
+   "venue": "",
+   "city": "Erfurt",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.boxsport-harz.de/",
+   "lat": 50.9778,
+   "lon": 11.0287
+  },
+  {
+   "id": "web:2027-02-13:paradise fight gala vol. 1",
+   "start": "2027-02-13",
+   "end": null,
+   "time": "18:00",
+   "title": "Paradise Fight Gala Vol. 1",
+   "kind": "Kickboxen, Muay Thai und Boxen",
+   "type": "kampf",
+   "venue": "Volkshaus",
+   "city": "Jena",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.boxsport-harz.de/",
+   "lat": 50.9282,
+   "lon": 11.5879
+  },
+  {
    "id": "babv:27-BABV/NWVBCK:2027-02-14",
    "start": "2027-02-14",
    "end": null,
@@ -157,6 +221,38 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 47.88,
    "lon": 10.6225
+  },
+  {
+   "id": "web:2027-02-20:gym fight pugilist bruchsal",
+   "start": "2027-02-20",
+   "end": null,
+   "time": "16:00",
+   "title": "Gym Fight Pugilist Bruchsal",
+   "kind": "Vereinskämpfe",
+   "type": "kampf",
+   "venue": "Pugilist Boxing Gym",
+   "city": "Bruchsal",
+   "code": "",
+   "source": "Web",
+   "url": "https://boxverbandbw.de/termine",
+   "lat": 49.1241,
+   "lon": 8.598
+  },
+  {
+   "id": "web:2027-03-13:36. thüringer meisterschaft",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "time": null,
+   "title": "36. Thüringer Meisterschaft",
+   "kind": "Landesmeisterschaft",
+   "type": "kampf",
+   "venue": "Unstruthalle",
+   "city": "Sömmerda",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.boxsport-harz.de/",
+   "lat": 51.1618,
+   "lon": 11.1175
   },
   {
    "id": "babv:27-BABV BABV_K27.17.1:2027-03-20",
@@ -253,6 +349,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 54.075,
    "lon": 13.91
+  },
+  {
+   "id": "web:2027-04-17:auswahl bayern gegen bc innsbruck",
+   "start": "2027-04-17",
+   "end": null,
+   "time": null,
+   "title": "Auswahl Bayern gegen BC Innsbruck",
+   "kind": "Vergleichskampf, 175 Jahre TSV Neuötting",
+   "type": "kampf",
+   "venue": "Festplatz",
+   "city": "Neuötting",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.bc-innsbruck.com/termine/",
+   "lat": 48.2406,
+   "lon": 12.6867
   },
   {
    "id": "babv:27-BABV U15 OP2027:2027-04-22",
@@ -415,6 +527,22 @@
    "lon": 8.5809
   },
   {
+   "id": "web:2027-09-05:bc köfering gegen bc innsbruck",
+   "start": "2027-09-05",
+   "end": null,
+   "time": "09:00",
+   "title": "BC Köfering gegen BC Innsbruck",
+   "kind": "Vergleichskampf auf dem Gillamoos",
+   "type": "kampf",
+   "venue": "Gillamoos",
+   "city": "Abensberg",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.bc-innsbruck.com/termine/",
+   "lat": 48.8332,
+   "lon": 11.8571
+  },
+  {
    "id": "babv:27-BABV BABV_K27.18.1:2027-10-15",
    "start": "2027-10-15",
    "end": "2027-10-17",
@@ -461,6 +589,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 51.1787,
    "lon": 7.1897
+  },
+  {
+   "id": "web:2027-11-20:pugilist boxnacht",
+   "start": "2027-11-20",
+   "end": null,
+   "time": "19:00",
+   "title": "Pugilist Boxnacht",
+   "kind": "Boxabend",
+   "type": "kampf",
+   "venue": "Pugilist Boxing Gym",
+   "city": "Bruchsal",
+   "code": "",
+   "source": "Web",
+   "url": "https://boxverbandbw.de/termine",
+   "lat": 49.1241,
+   "lon": 8.598
   }
  ]
 }
