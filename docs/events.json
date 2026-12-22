@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:19+00:00",
+ "updated": "2026-12-22T23:07+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -175,6 +175,22 @@
    "lon": 11.1341
   },
   {
+   "id": "web:2027-02-04:art of boxing cup 2027",
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "time": null,
+   "title": "Art of Boxing Cup 2027",
+   "kind": "Internationales Amateurturnier, U17, U19 und Elite",
+   "type": "kampf",
+   "venue": "Wächtersbacher Str. 80",
+   "city": "Frankfurt am Main",
+   "code": "",
+   "source": "Web",
+   "url": "https://boxerbase.com/de/e/smUFYGyz3aoF",
+   "lat": 50.1106,
+   "lon": 8.6821
+  },
+  {
    "id": "web:2027-02-13:max-schmeling-gedenk-fight",
    "start": "2027-02-13",
    "end": null,
@@ -186,7 +202,7 @@
    "city": "Erfurt",
    "code": "",
    "source": "Web",
-   "url": "https://www.boxsport-harz.de/",
+   "url": "https://www.thueringer-boxverband.de/veranstaltungen/2980769/2027/02/13/max-schmeling-gedenk-fight.html",
    "lat": 50.9778,
    "lon": 11.0287
   },
@@ -250,7 +266,7 @@
    "city": "Sömmerda",
    "code": "",
    "source": "Web",
-   "url": "https://www.boxsport-harz.de/",
+   "url": "https://www.thueringer-boxverband.de/veranstaltungen/2914626/2027/03/13/36.-thueringer-meisterschaft-im-boxen",
    "lat": 51.1618,
    "lon": 11.1175
   },
@@ -383,6 +399,22 @@
    "lon": 13.91
   },
   {
+   "id": "web:2027-04-24:dietzenbacher boxnacht",
+   "start": "2027-04-24",
+   "end": null,
+   "time": null,
+   "title": "Dietzenbacher Boxnacht",
+   "kind": "Boxnacht mit Nachwuchstalenten",
+   "type": "kampf",
+   "venue": "Capitol",
+   "city": "Dietzenbach",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.dietzenbach.de/Kultur-Freizeit/Kultur/Veranstaltungsreihen/Dietzenbacher-Boxnacht/",
+   "lat": 50.0172,
+   "lon": 8.7843
+  },
+  {
    "id": "babv:27-BABV_T27.C_FoBi.01:2027-04-24",
    "start": "2027-04-24",
    "end": null,
@@ -397,6 +429,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 48.8833,
    "lon": 12.5667
+  },
+  {
+   "id": "web:2027-04-24:force et honneur vi",
+   "start": "2027-04-24",
+   "end": null,
+   "time": "17:00",
+   "title": "Force et Honneur VI",
+   "kind": "Kampfsportgala mit Boxen, K1 und MMA",
+   "type": "kampf",
+   "venue": "Georg-Hänfling-Halle",
+   "city": "Eckental",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.marktspiegel.de/event/landkreis-erlangen-hoechstadt",
+   "lat": 49.5765,
+   "lon": 11.2059
   },
   {
    "id": "babv:27-BABV UWV U15-DM:2027-05-02",
@@ -527,6 +575,22 @@
    "lon": 8.5809
   },
   {
+   "id": "web:2027-06-12:ring of fire 24",
+   "start": "2027-06-12",
+   "end": null,
+   "time": "18:30",
+   "title": "Ring of Fire 24",
+   "kind": "Boxgala",
+   "type": "kampf",
+   "venue": "Bürgerhaus",
+   "city": "Unterschleißheim",
+   "code": "",
+   "source": "Web",
+   "url": "https://ringoffire-tickets.com/",
+   "lat": 48.277,
+   "lon": 11.5535
+  },
+  {
    "id": "web:2027-09-05:bc köfering gegen bc innsbruck",
    "start": "2027-09-05",
    "end": null,
@@ -541,6 +605,22 @@
    "url": "https://www.bc-innsbruck.com/termine/",
    "lat": 48.8332,
    "lon": 11.8571
+  },
+  {
+   "id": "web:2027-10-02:force et honneur vii",
+   "start": "2027-10-02",
+   "end": null,
+   "time": "17:00",
+   "title": "Force et Honneur VII",
+   "kind": "Kampfsportgala, Boxen noch nicht bestätigt",
+   "type": "kampf",
+   "venue": "Georg-Hänfling-Halle",
+   "city": "Eckental",
+   "code": "",
+   "source": "Web",
+   "url": "https://www.marktspiegel.de/event/landkreis-erlangen-hoechstadt",
+   "lat": 49.5765,
+   "lon": 11.2059
   },
   {
    "id": "babv:27-BABV BABV_K27.18.1:2027-10-15",
