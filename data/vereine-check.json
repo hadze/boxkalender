@@ -1,0 +1,650 @@
+{
+ "stand": "2026-12-22",
+ "vereine": [
+  {
+   "name": "1. ASC Nürnberg Süd 1907",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "ASV 1860 Neumarkt",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BC Eichstätt",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BC Feuchtwangen",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BC Weißenburg",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "Box-Club 1. FC Nürnberg e.V.",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "Boxsportverein Olympia Nürnberg e.V.",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BR Herzogenaurach",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BR TSV Stein 1875",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "BSV Ansbach",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "SC 04 Schwabach",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "SC Germania Nürnberg e.V.",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "SC Nürnberg 04",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "SGV Nürnberg-Fürth 1883",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "TSV 1860 Ansbach",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "TV 1848 Erlangen",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "TV 1860 Bad Windsheim e.V.",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "TV 1860 Gunzenhausen",
+   "bezirk": "Mittelfranken",
+   "website": null
+  },
+  {
+   "name": "AC Bavaria Forchheim 1908 e. V.",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "ATS Kulmbach 1861",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Black Hornets Boxing",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Bushido Coburg",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Coburg-Locals",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "SC Olympia Selb",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Sportgemeinschaft Rödental e.V.",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "SpVgg Bayern Hof",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "TS 1887 Marktredwitz/Dörflas",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Warriors Martial Arts Team e.V. Forchheim",
+   "bezirk": "Oberfranken",
+   "website": null
+  },
+  {
+   "name": "Boxclub H.K. 2006 e.V. Schweinfurt",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "Boxclub M.A. Winterstein e.V.",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "BSV Obernburg",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "BT-Tommy Würzburg",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "FC Kickers Würzburg",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "KSV Kitzingen",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "Sportfreunde der Würzburger Versorgungs- und Verkehrsbetriebe e.V",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "TG Karlstadt",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "TSV Bad Kissingen 1876",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "Turngemeinde Veitshöchheim 1877 e.V.",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "TV 1860 Aschaffenburg",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "Türkiyemspor SV-12 Schweinfurt",
+   "bezirk": "Unterfranken",
+   "website": null
+  },
+  {
+   "name": "Allgemeiner Sportverein Cham 1863 eingetragener Verein",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Amberg",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Boxfit Regensburg",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Burglengenfeld",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Heros i.d.Regensburger TS",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Schwandorf",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Sulzbach-Rosenberg",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "DJK Neumarkt 1921",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "KKV Regensburg",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "Profighter's DJK Weiden 1921",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "SSV Jahn Regensburg",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "SSV Köfering",
+   "bezirk": "Oberpfalz",
+   "website": null
+  },
+  {
+   "name": "BC Landau Isar 1962",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "BC Straubing",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Box -Club 1972 Simbach/Inn e.V.",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Box-Club Wallersdorf",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Boxas Passau e.V.",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "FC Ruderting",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Olympic Boxing Team e.V.",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Passauer Kampfsportgemeinschaft e.V.",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "SC Bavaria 1920 Landshut",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "SV Pocking",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Spielvereinigung 1860 Pfarrkirchen e.V.",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Plattling e.V. von 1863",
+   "bezirk": "Niederbayern",
+   "website": null
+  },
+  {
+   "name": "Allgemeiner Sportverein Dachau e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Allgemeiner Turn- und Sportverein Kirchseeon eingetragener Verein",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BB-Boxing 1961 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BC Eichenried",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BC Ingolstadt",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BC Murnau e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BC Piccolo Fürstenfeldbruck",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Bomaye Gym Munich e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Box-Club Traunstein eingetragener Verein",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BoxClub Hausham e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Boxclub Holzkirchen 1969 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Boxclub L. Cukur e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Boxwerk München",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BSC Dachau",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "BSV Mariposa e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "DJK Bavaria Rosenheim e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "EDELWEISS e. V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "FC Grün-Weiß Ingolstadt e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "FC Puchheim",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Fußballclub Scheuring e. V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "MTV 1861 Schrobenhausen",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Männer-Turn-Verein München von 1879 e.V. (MTV von 1879)",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "SB DJK Rosenheim",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "SC Armin München",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Sport-Verein München von 1880 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Sportclub Freising 1919 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Sportverein Günding e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Sportverein Puchheim e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "SV Hirten e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "SV Stadtwerke München",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "TSV 1860 Mühldorf",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "TSV 1860 München",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "TSV Oberhaching-Deisenhofen e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn - und Sportverein Schongau von 1863 e.V",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein 1852 Neuötting e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Haar e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein München-Milbertshofen eingetragener Verein",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Peißenberg e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Steinhöring, gegr. 1950, eingetragener Verein",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Traunreut e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turn-und Sportverein Erding 1862 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turnverein 1868 Burghausen e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Turnverein Altötting 1864 e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "Verein für Leibesübungen Waldkraiburg e.V.",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "VM Hit Squad Rosenheim",
+   "bezirk": "Oberbayern",
+   "website": null
+  },
+  {
+   "name": "1. BC Haan Augsburg",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "AIRBUS-SG Augsburg e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "BOX CLUB Kaufbeuren e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Box-Gym e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Boxclub Neuburg e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Boxfabrik Memmingen e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "BR Allgäu Immenstadt",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "BR Iller Senden",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Classic Boxen Augsburg e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "KC-Shogun Memmingen",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Polizei SV Augsburg",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "STABO BOXING e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "STAR-BOX-CLUB Kempten e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "TSV 1847 Schwaben Augsburg eV.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Aichach 1868 e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Turn- und Sportverein Königsbrunn e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Turnerspielmannszug Lindenberg e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "TV Kempten",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Türkischer Jugend- und Kulturverein Augsburg Nizam-i Alem Ocaklari e. V.",
+   "bezirk": "Schwaben",
+   "website": null
+  },
+  {
+   "name": "Verein für Leibesübungen 1898 Leipheim e.V.",
+   "bezirk": "Schwaben",
+   "website": null
+  }
+ ]
+}
