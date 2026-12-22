@@ -62,3 +62,15 @@ def test_verband_nicht_erreichbar(tmp_path, monkeypatch):
     run.main("2026-12-23")
     data = json.loads(run.OUT.read_text())
     assert len(data["events"]) == 28 and data["status"]["babv"]["ok"] is False
+
+
+def test_zweiter_versuch(monkeypatch):
+    class Antwort:
+        def __init__(self, text):
+            self.text = text
+
+        def raise_for_status(self):
+            pass
+    antworten = [Antwort("<title>Wartung</title>"), Antwort(HTML)]
+    monkeypatch.setattr(babv.requests, "get", lambda *a, **k: antworten.pop(0))
+    assert len(babv.fetch(pause=0)) == 28

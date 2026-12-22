@@ -14,6 +14,7 @@ ein neues Design. Ein Termin sieht so aus:
     Ende: 14.02.2027, 16:00 Uhr
 """
 import re
+import time
 
 import requests
 from bs4 import BeautifulSoup
@@ -102,10 +103,20 @@ def parse(html):
     return events
 
 
-def fetch():
-    r = requests.get(URL, headers=AGENT, timeout=30)
-    r.raise_for_status()
-    events = parse(r.text)
-    if not events:
-        raise RuntimeError("Keine Termine erkannt, vermutlich hat sich die Seite geändert")
-    return events
+def fetch(tries=3, pause=30):
+    """Die Seite liefert manchmal eine Antwort ohne Termine, deshalb mehrere Versuche."""
+    for n in range(1, tries + 1):
+        try:
+            r = requests.get(URL, headers=AGENT, timeout=30)
+            r.raise_for_status()
+            events = parse(r.text)
+            if events:
+                return events
+            title = BeautifulSoup(r.text, "html.parser").title
+            problem = f"keine Termine in der Antwort ({len(r.text)} Zeichen, Titel: {title.get_text(strip=True) if title else 'fehlt'})"
+        except requests.RequestException as e:
+            problem = str(e)
+        print(f"  Versuch {n}: {problem}")
+        if n < tries:
+            time.sleep(pause)
+    raise RuntimeError(problem)
