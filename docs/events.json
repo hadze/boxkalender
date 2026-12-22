@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:41+00:00",
+ "updated": "2026-12-22T22:11+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -246,7 +246,7 @@
    "title": "U17-DM",
    "kind": "DM / WM Jugend",
    "type": "kampf",
-   "venue": "Sportschule Zinnowitz",
+   "venue": "Sportschule Zinnowitz (Mecklenburg-Vorpommern)",
    "city": "Zinnowitz",
    "code": "27-BABV U17-DM",
    "source": "BABV",
@@ -262,7 +262,7 @@
    "title": "Ostsee-Pokal U15",
    "kind": "Turniere Jugend",
    "type": "kampf",
-   "venue": "Sportschule Zinnowitz",
+   "venue": "Sportschule Zinnowitz (Mecklenburg-Vorpommern)",
    "city": "Zinnowitz",
    "code": "27-BABV U15 OP2027",
    "source": "BABV",
@@ -310,7 +310,7 @@
    "title": "U15-DM",
    "kind": "DM / WM Jugend",
    "type": "kampf",
-   "venue": "Sport- und Bildungszentrum Lindow",
+   "venue": "Sport- und Bildungszentrum Lindow (Brandenburg)",
    "city": "Lindow",
    "code": "27-BABV U15-DM",
    "source": "BABV",
