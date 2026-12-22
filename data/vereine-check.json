@@ -9,7 +9,15 @@
   {
    "name": "ASV 1860 Neumarkt",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://asv-neumarkt.de/hp1/Startseite.htm",
+   "terminseiten": [
+    "https://asv-neumarkt.de/hp500/Termine.htm",
+    "https://asv-neumarkt.de/hp4000/Belegungstermine-Sporthalle.htm",
+    "https://asv-neumarkt.de/hp3994/Belegungstermine-Mehrzweckhalle.htm",
+    "https://asv-neumarkt.de/hp3937/Belegungstermine-Dojo.htm",
+    "https://asv-neumarkt.de/hp3992/Belegungstermine-Freigelaende.htm"
+   ],
+   "daten": []
   },
   {
    "name": "BC Eichstätt",
@@ -19,17 +27,31 @@
   {
    "name": "BC Feuchtwangen",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://boxclub-feuchtwangen.de/",
+   "terminseiten": [
+    "https://boxclub-feuchtwangen.de/veranstaltungen/",
+    "https://boxclub-feuchtwangen.de/veranstaltungen"
+   ],
+   "daten": []
   },
   {
    "name": "BC Weißenburg",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://bc-weissenburg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Box-Club 1. FC Nürnberg e.V.",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.box-club-fcn.de/",
+   "terminseiten": [
+    "https://www.box-club-fcn.de/events/",
+    "https://www.box-club-fcn.de/events/",
+    "https://www.box-club-fcn.de/2023/05/13/13-mai-2023-2-boxnacht-des-ac-bavaria-forchheim/",
+    "https://www.box-club-fcn.de/2022/11/19/19-november-2022-wuerzburg/"
+   ],
+   "daten": []
   },
   {
    "name": "Boxsportverein Olympia Nürnberg e.V.",
@@ -44,7 +66,9 @@
   {
    "name": "BR TSV Stein 1875",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.tsv-stein-1875.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "BSV Ansbach",
@@ -54,12 +78,18 @@
   {
    "name": "SC 04 Schwabach",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.sc04-schwabach.de/",
+   "terminseiten": [
+    "https://www.sc04-schwabach.de/taekwondo/termine/"
+   ],
+   "daten": []
   },
   {
    "name": "SC Germania Nürnberg e.V.",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://sc-germania.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "SC Nürnberg 04",
@@ -69,22 +99,51 @@
   {
    "name": "SGV Nürnberg-Fürth 1883",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.sgv-1883.de/",
+   "terminseiten": [
+    "https://www.sgv-1883.de/veranstaltungen/index.php?mandat=200539",
+    "https://www.sgv-1883.de/veranstaltungen/index.php?mandat=200533",
+    "https://www.sgv-1883.de/veranstaltungen/index.php?mandat=200559",
+    "https://www.sgv-1883.de/veranstaltungen/index.php?mandat=200571",
+    "https://www.sgv-1883.de/seite/398145/wettkampfbilder.html"
+   ],
+   "daten": []
   },
   {
    "name": "TSV 1860 Ansbach",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://tsv1860ansbach.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "TV 1848 Erlangen",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.tv48-erlangen.de/",
+   "terminseiten": [
+    "https://www.tv48-erlangen.de/de/tv-erlangen/175/veranstaltungen/sparkassen-box-battle/",
+    "https://www.tv48-erlangen.de/de/Veranstaltungen-Geselligkeit/jugendleitung/aktuelles/",
+    "https://www.tv48-erlangen.de/de/Veranstaltungen-Geselligkeit/48er-senioren/aktuelles/",
+    "https://www.tv48-erlangen.de/de/Veranstaltungen-Geselligkeit/lungerer/ueber-uns/"
+   ],
+   "daten": []
   },
   {
    "name": "TV 1860 Bad Windsheim e.V.",
    "bezirk": "Mittelfranken",
-   "website": null
+   "website": "https://www.tv1860badwindsheim.de/",
+   "terminseiten": [
+    "https://www.tv1860badwindsheim.de/own_pages/view/56",
+    "https://www.tv1860badwindsheim.de/own_pages/view/57",
+    "https://www.tv1860badwindsheim.de/events/index"
+   ],
+   "daten": [
+    {
+     "datum": "2027-03-06",
+     "text": "… +++ TV1860 Bad Windsheim Boxen Home Abteilungen Boxen Termine 06.03.2027 19:30 Chrysanthemenball Kur- & Kongress-Center Bad Windsheim Sponsoren Login Um dich einloggen zu können, müssen 'Funktionale Cookies' gese",
+     "url": "https://www.tv1860badwindsheim.de/departments/view/17"
+    }
+   ]
   },
   {
    "name": "TV 1860 Gunzenhausen",
@@ -94,12 +153,35 @@
   {
    "name": "AC Bavaria Forchheim 1908 e. V.",
    "bezirk": "Oberfranken",
-   "website": null
+   "website": "https://ac-bavaria.com/",
+   "terminseiten": [
+    "https://ac-bavaria.com/kurs/64-boxen-wettkampf-training-2",
+    "https://ac-bavaria.com/news/2-siege-2-niederlagen-bei-boxveranstaltung-in-kulmbach",
+    "https://ac-bavaria.com/news/die-boxnacht-2023-rueckt-immer-naeher-noch-28-tage-bis-zur-fightnight",
+    "https://ac-bavaria.com/news/boxnacht-2023",
+    "https://ac-bavaria.com/news/boxnacht-2022"
+   ],
+   "daten": []
   },
   {
    "name": "ATS Kulmbach 1861",
    "bezirk": "Oberfranken",
-   "website": null
+   "website": "https://www.ats-kulmbach.de/",
+   "terminseiten": [
+    "https://www.ats-kulmbach.de/termine/"
+   ],
+   "daten": [
+    {
+     "datum": "2026-12-24",
+     "text": "chbar nur Mittwoch 8.00 - 12.00 Uhr Freitag 17.00 - 19.00 Uhr Die Geschäftsstelle ist vom 24.12.2026 bis einschließlich 08.01.2027 geschlossen. Wir wünschen allen besinnliche Feiertage und einen guten Rutsch ins neue Jahr. Terminplan 2026 a",
+     "url": "https://www.ats-kulmbach.de/abteilungen/boxen/"
+    },
+    {
+     "datum": "2027-01-08",
+     "text": "0 Uhr Freitag 17.00 - 19.00 Uhr Die Geschäftsstelle ist vom 24.12.2026 bis einschließlich 08.01.2027 geschlossen. Wir wünschen allen besinnliche Feiertage und einen guten Rutsch ins neue Jahr. Terminplan 2026 auf Seite \"Termine\" Sitzungen b",
+     "url": "https://www.ats-kulmbach.de/abteilungen/boxen/"
+    }
+   ]
   },
   {
    "name": "Black Hornets Boxing",
@@ -114,7 +196,9 @@
   {
    "name": "Coburg-Locals",
    "bezirk": "Oberfranken",
-   "website": null
+   "website": "https://www.coburg-locals.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "SC Olympia Selb",
@@ -124,12 +208,28 @@
   {
    "name": "Sportgemeinschaft Rödental e.V.",
    "bezirk": "Oberfranken",
-   "website": null
+   "website": "https://sgroedental.de/",
+   "terminseiten": [
+    "https://sgroedental.de/termine",
+    "https://sgroedental.de/termine/sportkurse",
+    "https://sgroedental.de/termine/veranstaltungen-spieltage",
+    "https://sgroedental.de/termine/vereinstermine",
+    "https://sgroedental.de/termine/trainingszeiten"
+   ],
+   "daten": []
   },
   {
    "name": "SpVgg Bayern Hof",
    "bezirk": "Oberfranken",
-   "website": null
+   "website": "https://bayern-hof.de",
+   "terminseiten": [
+    "https://bayern-hof.de/events/",
+    "https://bayern-hof.de/events/liste/",
+    "https://bayern-hof.de/events/liste/?eventDisplay=past",
+    "https://bayern-hof.de/events/liste/seite/2/",
+    "https://bayern-hof.de/event/asv-neumarkt-spvgg-bayern-hof-6/"
+   ],
+   "daten": []
   },
   {
    "name": "TS 1887 Marktredwitz/Dörflas",
@@ -154,7 +254,9 @@
   {
    "name": "BSV Obernburg",
    "bezirk": "Unterfranken",
-   "website": null
+   "website": "https://bsv-obernburg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "BT-Tommy Würzburg",
@@ -164,17 +266,26 @@
   {
    "name": "FC Kickers Würzburg",
    "bezirk": "Unterfranken",
-   "website": null
+   "website": "https://www.wuerzburger-kickers.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "KSV Kitzingen",
    "bezirk": "Unterfranken",
-   "website": null
+   "website": "https://www.ksv-kitzingen.de/",
+   "terminseiten": [
+    "https://www.ksv-kitzingen.de/news-detailansicht?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=166&cHash=ed90f1ba8ada01f6505c31d37f6df93d",
+    "https://www.ksv-kitzingen.de/news-detailansicht?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=162&cHash=41753a7394ecc80e15b823bd0a79b5db"
+   ],
+   "daten": []
   },
   {
    "name": "Sportfreunde der Würzburger Versorgungs- und Verkehrsbetriebe e.V",
    "bezirk": "Unterfranken",
-   "website": null
+   "website": "https://www.sportfreunde-wvv.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "TG Karlstadt",
@@ -204,7 +315,11 @@
   {
    "name": "Allgemeiner Sportverein Cham 1863 eingetragener Verein",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://www.asv-cham.de/",
+   "terminseiten": [
+    "https://www.asv-cham.de/veranstaltungen/"
+   ],
+   "daten": []
   },
   {
    "name": "BC Amberg",
@@ -214,7 +329,9 @@
   {
    "name": "BC Boxfit Regensburg",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://www.boxfit.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "BC Burglengenfeld",
@@ -239,22 +356,83 @@
   {
    "name": "DJK Neumarkt 1921",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://djkneumarkt.de/hp1/Startseite.htm",
+   "terminseiten": [
+    "https://djkneumarkt.de/hp410/News-Termine.htm"
+   ],
+   "daten": [
+    {
+     "datum": "2027-01-09",
+     "text": "- 836 765 09 News Termine Kontakt Aktuelle Termine Tennisabteilung belegt Turnhalle Wann? 09.01.2027 08:00 bis 16:00 Uhr weiterlesen » Turnabteilung belegt Turnhalle Wann? Beginn: 09.01.2027 16:00 Uhr Ende: 10.01.2027 14:00 Uhr weiterlesen",
+     "url": "https://djkneumarkt.de/hp458/PowerBoxFit-Boxen.htm"
+    },
+    {
+     "datum": "2027-01-10",
+     "text": "Uhr weiterlesen » Turnabteilung belegt Turnhalle Wann? Beginn: 09.01.2027 16:00 Uhr Ende: 10.01.2027 14:00 Uhr weiterlesen » weitere Termine » Vereinsgaststätte Anemos Unsere Vereinsgaststätte Anemos bietet Mittags- und Abendküche griechisc",
+     "url": "https://djkneumarkt.de/hp458/PowerBoxFit-Boxen.htm"
+    }
+   ]
   },
   {
    "name": "KKV Regensburg",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://www.kkv-regensburg.de/",
+   "terminseiten": [],
+   "daten": [
+    {
+     "datum": "2026-12-24",
+     "text": "ite: Startseite Trainingszeiten Weihnachtsferien 2026 Für Taekwondo ist in den Ferien vom 24.12.2026 - 08.01.2027 kein Training Das nächste Kinder- und Erwachsenentraining beginnt wieder am Dienstag den 12.01.2027 Für Erwachsene kann Traini",
+     "url": "https://www.kkv-regensburg.de/"
+    },
+    {
+     "datum": "2026-12-25",
+     "text": "mt werden. Hier läuft das Training wie gewohnt weiter. Bei den Boxern findet an den Tagen 25.12.2026 sowie 31.12.2026 und 01.01.2027 kein Training statt Wir wünschen ein ruhiges besinnliches Weihnachtsfest. Bleibt gesund und passt auf euch",
+     "url": "https://www.kkv-regensburg.de/"
+    },
+    {
+     "datum": "2026-12-31",
+     "text": "äuft das Training wie gewohnt weiter. Bei den Boxern findet an den Tagen 25.12.2026 sowie 31.12.2026 und 01.01.2027 kein Training statt Wir wünschen ein ruhiges besinnliches Weihnachtsfest. Bleibt gesund und passt auf euch auf!!! Taekwondo-",
+     "url": "https://www.kkv-regensburg.de/"
+    },
+    {
+     "datum": "2027-01-01",
+     "text": "ng wie gewohnt weiter. Bei den Boxern findet an den Tagen 25.12.2026 sowie 31.12.2026 und 01.01.2027 kein Training statt Wir wünschen ein ruhiges besinnliches Weihnachtsfest. Bleibt gesund und passt auf euch auf!!! Taekwondo-Elterntraining",
+     "url": "https://www.kkv-regensburg.de/"
+    },
+    {
+     "datum": "2027-01-08",
+     "text": "te Trainingszeiten Weihnachtsferien 2026 Für Taekwondo ist in den Ferien vom 24.12.2026 - 08.01.2027 kein Training Das nächste Kinder- und Erwachsenentraining beginnt wieder am Dienstag den 12.01.2027 Für Erwachsene kann Training nach Verei",
+     "url": "https://www.kkv-regensburg.de/"
+    },
+    {
+     "datum": "2027-01-12",
+     "text": "kein Training Das nächste Kinder- und Erwachsenentraining beginnt wieder am Dienstag den 12.01.2027 Für Erwachsene kann Training nach Vereinbarung in der Gruppe abgestimmt werden. Hier läuft das Training wie gewohnt weiter. Bei den Boxern",
+     "url": "https://www.kkv-regensburg.de/"
+    }
+   ]
   },
   {
    "name": "Profighter's DJK Weiden 1921",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://www.djkweiden.de/",
+   "terminseiten": [
+    "https://www.djkweiden.de/kalender/",
+    "https://www.djkweiden.de/erfolgreicher-wettkampfabend-fuer-die-djk-weiden-in-chemnitz/",
+    "https://www.djkweiden.de/kalender/liste/",
+    "https://www.djkweiden.de/kalender/monat/",
+    "https://www.djkweiden.de/kalender/heute/"
+   ],
+   "daten": []
   },
   {
    "name": "SSV Jahn Regensburg",
    "bezirk": "Oberpfalz",
-   "website": null
+   "website": "https://www.ssv-jahn.de/",
+   "terminseiten": [
+    "https://www.ssv-jahn.de/business/netzwerk/veranstaltungen",
+    "https://www.ssv-jahn.de/aktuelles/detail/terminierung-spieltage-21-bis-24"
+   ],
+   "daten": []
   },
   {
    "name": "SSV Köfering",
@@ -264,7 +442,9 @@
   {
    "name": "BC Landau Isar 1962",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "http://bc-landau.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "BC Straubing",
@@ -274,17 +454,23 @@
   {
    "name": "Box -Club 1972 Simbach/Inn e.V.",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://bc-simbach.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Box-Club Wallersdorf",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://www.boxclub-wallersdorf.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Boxas Passau e.V.",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://www.boxas-passau.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "FC Ruderting",
@@ -309,32 +495,62 @@
   {
    "name": "SV Pocking",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://www.svpocking.de/",
+   "terminseiten": [
+    "https://www.svpocking.de/Sportangebot/Fitness-fuer-zu-Hause/Gesundheits-und-Praeventionssport/",
+    "https://www.svpocking.de/Presse/SVP-Presse-2016/Bildungs-Infoveranstaltung-in-Passau-2017/",
+    "https://www.svpocking.de/Sportangebot/Fitness-fuer-zu-Hause/Gesundheits-und-Praeventionssport/index.php/;focus=STRATP_com_cm4all_wdn_social_Youtube_27588959&frame=STRATP_com_cm4all_wdn_social_Youtube_27588959",
+    "https://www.svpocking.de/Sportangebot/Fitness-fuer-zu-Hause/Gesundheits-und-Praeventionssport/index.php/;focus=STRATP_com_cm4all_wdn_social_Youtube_27588971&frame=STRATP_com_cm4all_wdn_social_Youtube_27588971",
+    "https://www.svpocking.de/Sportangebot/Fitness-fuer-zu-Hause/Gesundheits-und-Praeventionssport/index.php/;focus=STRATP_com_cm4all_wdn_social_Youtube_27588984&frame=STRATP_com_cm4all_wdn_social_Youtube_27588984"
+   ],
+   "daten": []
   },
   {
    "name": "Turn- und Spielvereinigung 1860 Pfarrkirchen e.V.",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://tus-pfarrkirchen.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Plattling e.V. von 1863",
    "bezirk": "Niederbayern",
-   "website": null
+   "website": "https://www.tsvplattling.de/",
+   "terminseiten": [
+    "https://www.tsvplattling.de/index.php/sportabzeichen/termine/",
+    "https://www.tsvplattling.de/index.php/termine/"
+   ],
+   "daten": []
   },
   {
    "name": "Allgemeiner Sportverein Dachau e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.asv-dachau.de/",
+   "terminseiten": [
+    "https://www.asv-dachau.de/theater-events/events",
+    "https://www.asv-dachau.de/theater-events",
+    "https://www.asv-dachau.de/kinder/familienzeit-events",
+    "https://www.asv-dachau.de/theater-events/theater",
+    "https://www.asv-dachau.de/theater-events/gastronomie"
+   ],
+   "daten": []
   },
   {
    "name": "Allgemeiner Turn- und Sportverein Kirchseeon eingetragener Verein",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://atsv-kirchseeon.de/",
+   "terminseiten": [
+    "https://atsv-kirchseeon.de/gewaltpraevention/",
+    "https://atsv-kirchseeon.de/der-atsv-adventskalender-2026/"
+   ],
+   "daten": []
   },
   {
    "name": "BB-Boxing 1961 e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.bbboxing.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "BC Eichenried",
@@ -354,7 +570,15 @@
   {
    "name": "BC Piccolo Fürstenfeldbruck",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.boxclub-piccolo.de/",
+   "terminseiten": [
+    "https://www.boxclub-piccolo.de/unsere-wettk%C3%A4mpfer/",
+    "https://www.boxclub-piccolo.de/terminplanung/",
+    "https://www.boxclub-piccolo.de/archiv-2025/veranstaltungen-2025/",
+    "https://www.boxclub-piccolo.de/archiv-2025/veranstaltungen-2025/3-mai-1-challenge-cup-2025-festzelt-ffb/",
+    "https://www.boxclub-piccolo.de/archiv-2025/veranstaltungen-2025/bilder-1-challenge-cup-2025/"
+   ],
+   "daten": []
   },
   {
    "name": "Bomaye Gym Munich e.V.",
@@ -369,7 +593,9 @@
   {
    "name": "BoxClub Hausham e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://boxclub-hausham.de",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Boxclub Holzkirchen 1969 e.V.",
@@ -384,7 +610,11 @@
   {
    "name": "Boxwerk München",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://boxwerk.de/",
+   "terminseiten": [
+    "https://boxwerk.de/events/"
+   ],
+   "daten": []
   },
   {
    "name": "BSC Dachau",
@@ -399,7 +629,18 @@
   {
    "name": "DJK Bavaria Rosenheim e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.djk-bavaria-rosenheim.de/",
+   "terminseiten": [
+    "https://www.djk-bavaria-rosenheim.de/Termine",
+    "https://www.djk-bavaria-rosenheim.de/Praevention-sexuelle-Gewalt"
+   ],
+   "daten": [
+    {
+     "datum": "2027-01-24",
+     "text": "er Prävention sexuelle Gewalt Q! Veranstaltungen (Kurzform), Näheres siehe Jahresplanung: 24.01.2027 Box-Bezirkstag München, 10.00 Uhr 08.02.2026 BC Holzkirchen Box-Sparing-Training 01.03.2026 Boxen Rosenheim AuerBräu-Festhalle 11.00 Uhr 06",
+     "url": "https://www.djk-bavaria-rosenheim.de/Termine"
+    }
+   ]
   },
   {
    "name": "EDELWEISS e. V.",
@@ -414,22 +655,48 @@
   {
    "name": "FC Puchheim",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.fc-puchheim.de/",
+   "terminseiten": [
+    "https://www.fc-puchheim.de/sportangebote/judo/termine-der-abteilung-judo/",
+    "https://www.fc-puchheim.de/sportangebote/karate/kar_termine/"
+   ],
+   "daten": []
   },
   {
    "name": "Fußballclub Scheuring e. V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://fc-scheuring.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "MTV 1861 Schrobenhausen",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.mtv-schrobenhausen.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Männer-Turn-Verein München von 1879 e.V. (MTV von 1879)",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.mtv-muenchen.de/",
+   "terminseiten": [
+    "https://www.mtv-muenchen.de/Verein/Ueber-uns/Praevention/",
+    "https://www.mtv-muenchen.de/Service/Veranstaltungen-Termine/Sommerfest/",
+    "https://www.mtv-muenchen.de/Aktuelles/685679/Nachwuchsveranstaltung-neue-Trainingseinheit/"
+   ],
+   "daten": [
+    {
+     "datum": "2027-01-10",
+     "text": "Sportzentrum Alle Trainingszeiten anzeigen Aktuelles 20.12.2026 Trainingsplan 21.12.2026-10.01.2027 Trainingsplan 21.12.2026-10.01.2027 das Jahr neigt sich dem Ende zu und auch bei uns im Boxkeller kehrt über die Feiertage etwas Ruhe ein.",
+     "url": "https://www.mtv-muenchen.de/Sportangebot/Boxen/"
+    },
+    {
+     "datum": "2027-01-11",
+     "text": "t, bieten wir während der Weihnachtsferien einen reduzierten Trainingsplan an. Ab Montag, 11.01.2027 starten wir dann wieder regulär nach dem normalen Wochenplan in das neue Jahr. Wir wünschen Euch und Euren Familien ruhige Feiertage, gute",
+     "url": "https://www.mtv-muenchen.de/Sportangebot/Boxen/"
+    }
+   ]
   },
   {
    "name": "SB DJK Rosenheim",
@@ -439,82 +706,137 @@
   {
    "name": "SC Armin München",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.sc-armin.de/",
+   "terminseiten": [
+    "https://www.sc-armin.de/klub/sportclub-armin-1893-muenchen-e-v/sider/kalender"
+   ],
+   "daten": []
   },
   {
    "name": "Sport-Verein München von 1880 e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://sv1880.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Sportclub Freising 1919 e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.scfreising.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Sportverein Günding e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.sv-guending.de/",
+   "terminseiten": [
+    "https://www.sv-guending.de/category/allgemein/veranstaltungen/",
+    "https://www.sv-guending.de/termine/",
+    "https://www.sv-guending.de/sommerturnier/",
+    "https://www.sv-guending.de/wp-login.php?redirect_to=https%3A%2F%2Fwww.sv-guending.de%2Fcategory%2Fallgemein%2Fveranstaltungen%2F",
+    "https://www.sv-guending.de/wp-login.php?redirect_to=https%3A%2F%2Fwww.sv-guending.de%2Ftermine%2F"
+   ],
+   "daten": []
   },
   {
    "name": "Sportverein Puchheim e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.svpuchheim.de/",
+   "terminseiten": [
+    "https://www.svpuchheim.de/index.php/der-verein/termine"
+   ],
+   "daten": []
   },
   {
    "name": "SV Hirten e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.sv-hirten.de/wordpress/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "SV Stadtwerke München",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.sv-stadtwerke-muenchen.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "TSV 1860 Mühldorf",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsv-muehldorf.de/",
+   "terminseiten": [
+    "https://www.tsv-muehldorf.de/sportarten/praeventions-sport/"
+   ],
+   "daten": []
   },
   {
    "name": "TSV 1860 München",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://tsv1860.org/startseite.html",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "TSV Oberhaching-Deisenhofen e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://tsv-oberhaching.org/",
+   "terminseiten": [
+    "https://tsv-oberhaching.org/index.php/veranstaltungen"
+   ],
+   "daten": []
   },
   {
    "name": "Turn - und Sportverein Schongau von 1863 e.V",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsv-schongau.de/",
+   "terminseiten": [
+    "https://www.tsv-schongau.de/tsv-schongau/termine/"
+   ],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein 1852 Neuötting e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsvneuoetting.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Haar e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsv-haar.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein München-Milbertshofen eingetragener Verein",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsv-milbertshofen.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Peißenberg e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsvpeissenberg.de/",
+   "terminseiten": [
+    "https://www.tsvpeissenberg.de/event/teilnahme-beim-8-winterzauber-am-rathausplatz-16-21-uhr/",
+    "https://www.tsvpeissenberg.de/events/",
+    "https://www.tsvpeissenberg.de/event/fussball-hallenmeisterschaft-finalrunde-zugspitze-u-13-d-junioren-ab-1615-uhr-glueckauf-turnhalle/",
+    "https://www.tsvpeissenberg.de/events/kategorie/tsv/fussball/",
+    "https://www.tsvpeissenberg.de/events/liste/"
+   ],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Steinhöring, gegr. 1950, eingetragener Verein",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://tsv-steinhoering.de/",
+   "fehler": "HTTPSConnectionPool(host='tsv-steinhoering.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tsv-steinhoeri",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Traunreut e.V.",
@@ -524,22 +846,46 @@
   {
    "name": "Turn-und Sportverein Erding 1862 e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.tsverding.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turnverein 1868 Burghausen e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://tv1868.de/",
+   "terminseiten": [
+    "https://tv1868.de/erfolgreicher-wettkampfstart/",
+    "https://tv1868.de/category/termine/",
+    "https://tv1868.de/category/ju-jutsu-termine/"
+   ],
+   "daten": []
   },
   {
    "name": "Turnverein Altötting 1864 e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://tv-altoetting.de/",
+   "terminseiten": [
+    "https://tv-altoetting.de/events/kinderfasching/",
+    "https://tv-altoetting.de/events/ostereiersuche-2027/",
+    "https://tv-altoetting.de/abteilungen/bike-ski-run/events/hubert-kolditz-gedachtnislauf/",
+    "https://tv-altoetting.de/verein/alletermine/",
+    "https://tv-altoetting.de/abteilungen/bike-ski-run/wintertermine-2022-23/"
+   ],
+   "daten": []
   },
   {
    "name": "Verein für Leibesübungen Waldkraiburg e.V.",
    "bezirk": "Oberbayern",
-   "website": null
+   "website": "https://www.vfl-waldkraiburg.de/",
+   "terminseiten": [
+    "https://www.vfl-waldkraiburg.de/vfl-kalender/kategorie/boxen/",
+    "https://www.vfl-waldkraiburg.de/vfl-kalender/kategorie/boxen/liste/",
+    "https://www.vfl-waldkraiburg.de/vfl-kalender/kategorie/boxen/monat/",
+    "https://www.vfl-waldkraiburg.de/vfl-kalender/kategorie/boxen/heute/",
+    "https://www.vfl-waldkraiburg.de/vfl-kalender/kategorie/boxen/2026-11/"
+   ],
+   "daten": []
   },
   {
    "name": "VM Hit Squad Rosenheim",
@@ -549,7 +895,9 @@
   {
    "name": "1. BC Haan Augsburg",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.bchaan.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "AIRBUS-SG Augsburg e.V.",
@@ -559,7 +907,9 @@
   {
    "name": "BOX CLUB Kaufbeuren e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://bc-kaufbeuren.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Box-Gym e.V.",
@@ -569,7 +919,9 @@
   {
    "name": "Boxclub Neuburg e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.boxclub-neuburg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Boxfabrik Memmingen e.V.",
@@ -589,7 +941,9 @@
   {
    "name": "Classic Boxen Augsburg e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.classicboxen.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "KC-Shogun Memmingen",
@@ -599,12 +953,16 @@
   {
    "name": "Polizei SV Augsburg",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.psv-augsburg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "STABO BOXING e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://stabo-boxing.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "STAR-BOX-CLUB Kempten e.V.",
@@ -614,22 +972,36 @@
   {
    "name": "TSV 1847 Schwaben Augsburg eV.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.tsv-schwaben-augsburg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Aichach 1868 e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://www.tsv-aichach.de/",
+   "terminseiten": [
+    "https://www.tsv-aichach.de/praevention-sexualisierte-gewalt-56872/",
+    "https://www.tsv-aichach.de/aktuelles/termine/",
+    "https://www.tsv-aichach.de/abteilungen/praeventionssport-kurse/",
+    "https://www.tsv-aichach.de/veranstaltungen/",
+    "https://www.tsv-aichach.de/aktuelles/termine/trainigstermine/"
+   ],
+   "daten": []
   },
   {
    "name": "Turn- und Sportverein Königsbrunn e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://tsv-koenigsbrunn.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "Turnerspielmannszug Lindenberg e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://tsz-lindenberg.de/",
+   "terminseiten": [],
+   "daten": []
   },
   {
    "name": "TV Kempten",
@@ -644,7 +1016,9 @@
   {
    "name": "Verein für Leibesübungen 1898 Leipheim e.V.",
    "bezirk": "Schwaben",
-   "website": null
+   "website": "https://vfl-leipheim.de/",
+   "terminseiten": [],
+   "daten": []
   }
  ]
 }
