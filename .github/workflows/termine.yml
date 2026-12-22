@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push: # nach Änderungen am Scraper gleich neu holen
     branches: [main]
-    paths: ["scraper/**", "data/manual.json", "data/quellen.json", ".github/workflows/termine.yml"]
+    paths: ["scraper/**", "data/manual.json", "data/found.json", "data/quellen.json", ".github/workflows/termine.yml"]
 permissions: {}
 jobs:
   # Claude sucht im Web. Dieser Job liest fremde Seiten und darf deshalb nichts am Repo ändern.
