@@ -4,8 +4,12 @@
   --display:Impact,"Haettenschweiler","Arial Narrow Bold","Avenir Next Condensed",sans-serif;
   color-scheme:light dark;
 }
-@media (prefers-color-scheme:dark){:root{
+/* Dunkel: automatisch nach iPhone-Einstellung oder fest gewählt. Beide Blöcke gleich halten. */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
   --bg:#0E131B; --surface:#171E29; --ink:#E9EDF3; --muted:#9AA5B5; --line:#2A3443; --red-text:#FF6B79; --blue-text:#8DB1FF}}
+:root[data-theme=dark]{
+  --bg:#0E131B; --surface:#171E29; --ink:#E9EDF3; --muted:#9AA5B5; --line:#2A3443; --red-text:#FF6B79; --blue-text:#8DB1FF; color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%;
@@ -16,6 +20,9 @@ button{cursor:pointer}
 :focus-visible{outline:2px solid var(--blue-text,var(--blue));outline-offset:2px}
 
 header{padding-top:18px}
+.head-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.head-row .stand{margin:0}
+#theme{flex:none;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--surface);font-size:.85rem;font-weight:600}
 .ropes{height:9px;background:linear-gradient(var(--red) 0 2px,transparent 2px 3.5px,var(--ink) 3.5px 5.5px,transparent 5.5px 7px,var(--blue) 7px)}
 h1{font:400 clamp(2.3rem,11vw,3.6rem)/1 var(--display);text-transform:uppercase;margin:14px 0 6px}
 h1 span{color:var(--red-text,var(--red))}

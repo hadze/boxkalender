@@ -87,6 +87,23 @@ function openSheet(e) {
   $("sheet").showModal();
 }
 
+/* Darstellung: Automatisch folgt dem iPhone, sonst fest hell oder dunkel */
+const THEMES = {auto: "Automatisch", light: "Hell", dark: "Dunkel"};
+let theme = THEMES[store.get("theme", "auto")] ? store.get("theme", "auto") : "auto";
+const themeColors = [...document.querySelectorAll('meta[name="theme-color"]')].map(m => [m, m.content]);
+function applyTheme() {
+  if (theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = theme;
+  themeColors.forEach(([m, own]) => { m.content = theme === "auto" ? own : themeColors[theme === "dark" ? 1 : 0][1]; });
+  $("theme").textContent = THEMES[theme];
+  $("theme").setAttribute("aria-label", `Darstellung: ${THEMES[theme]}. Tippen zum Wechseln`);
+}
+$("theme").onclick = () => {
+  const keys = Object.keys(THEMES);
+  theme = keys[(keys.indexOf(theme) + 1) % keys.length];
+  store.set("theme", theme); applyTheme();
+};
+applyTheme();
+
 /* Bedienung */
 $("radius").value = radius;
 $("radius").oninput = ev => { radius = +ev.target.value; store.set("radius", radius); render(); };

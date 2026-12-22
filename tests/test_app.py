@@ -79,6 +79,23 @@ def test_wunsch(page):
     assert "/issues/new?title=Wunsch%3A%20Zeig" in url and "%26%20mehr" in url
 
 
+def test_hell_dunkel(page):
+    farbe = lambda: page.evaluate("getComputedStyle(document.body).backgroundColor")
+    hell, dunkel = "rgb(238, 241, 245)", "rgb(14, 19, 27)"
+    knopf = page.locator("#theme")
+    page.emulate_media(color_scheme="dark")
+    assert knopf.inner_text() == "Automatisch" and farbe() == dunkel
+    knopf.click()
+    assert knopf.inner_text() == "Hell" and farbe() == hell
+    page.reload()  # Auswahl bleibt erhalten
+    assert knopf.inner_text() == "Hell" and farbe() == hell
+    page.emulate_media(color_scheme="light")
+    knopf.click()
+    assert knopf.inner_text() == "Dunkel" and farbe() == dunkel
+    knopf.click()
+    assert knopf.inner_text() == "Automatisch" and farbe() == hell
+
+
 def test_passt_aufs_iphone(page):
     for view in ("Termine", "Vereine", "Wunsch"):
         page.get_by_role("button", name=view, exact=True).click()
