@@ -1,6 +1,6 @@
 """Prüft die Websites aller Vereine aus docs/vereine.json auf Termine.
 
-Bezirksseite des Verbands -> Website des Vereins -> Seiten, die nach Terminen oder Boxen aussehen.
+data/vereine-adressen.json (mögliche Adressen) -> passende Website -> Seiten, die nach Terminen oder Boxen aussehen.
 Ergebnis: data/vereine-check.json. Gespeichert werden nur Website, gefundene Seiten und
 Textstellen mit kommenden Daten, keine Kontaktdaten. robots.txt wird beachtet.
 """
@@ -43,44 +43,28 @@ def dates(text, today):
     return out
 
 
-def words(name):
-    skip = {"verein", "eingetragener", "von", "und", "der", "e", "v", "ev", "gegr", "turn", "sportverein", "in", "i", "d"}
-    return {w for w in re.findall(r"[a-zäöüß]+|\d+", name.lower().replace("-", " ")) if w not in skip}
+def fits(html, hints):
+    """Gehört die Seite zum Verein? Merkmal und Sportbezug müssen im Text stehen."""
+    soup = BeautifulSoup(html, "html.parser")
+    title = soup.title.get_text(" ") if soup.title else ""
+    text = f"{title} {soup.get_text(' ')}".lower()
+    return any(h.lower() in text for h in hints) and bool(re.search(r"verein|abteilung|training|mitglied", text)) \
+        and not re.search(r"domain (?:steht|is|kaufen|parking)|diese domain", text)
 
 
-FREEMAIL = re.compile(r"^(gmail|googlemail|gmx|web|t-online|yahoo|hotmail|outlook|live|icloud|freenet|aol|arcor|online|mail|me|msn|kabelmail|vodafone|posteo|bnv-bamberg|boxen-babv)\.")
-
-
-def websites(html):
-    """Karten einer Bezirksseite: {Vereinsname: Website}. Fehlt die Website, zählt die Domain der Vereinsmail."""
-    out = {}
-    for strong in BeautifulSoup(html, "html.parser").find_all(["strong", "b", "h3", "h4"]):
-        name = " ".join(strong.get_text(" ").split())
-        card = strong.parent
-        for _ in range(4):
-            if card is None or card.find("a", href=True) or card.name in ("article", "main", "body"):
-                break
-            card = card.parent
-        if not name or card is None or len(card.find_all(["strong", "b", "h3", "h4"])) > 3:
-            continue
-        found = None
-        for a in card.find_all("a", href=True):
-            url = urlparse(a["href"])
-            if url.scheme in ("http", "https") and not re.search(r"boxen-babv|liga\.nu|google|facebook|instagram", url.netloc):
-                found = a["href"]
-                break
-            if url.scheme == "mailto" and "@" in url.path:
-                domain = url.path.split("@")[1].split("?")[0].strip().lower()
-                if not FREEMAIL.match(domain):
-                    found = found or f"https://{domain}/"
-        out[name] = found
-    return out
-
-
-def match(club, cards):
-    want = words(club)
-    best = max(cards, key=lambda n: len(want & words(n)) / max(1, len(want | words(n))), default=None)
-    return best if best and len(want & words(best)) / max(1, len(want | words(best))) >= 0.5 else None
+def find_website(entry):
+    for host in entry["adressen"]:
+        for prefix in ("https://www.", "https://", "http://www."):
+            if prefix.endswith("www.") and host.count(".") > 1:
+                continue
+            try:
+                html, final = Site(0).get(prefix + host + "/")
+            except (requests.RequestException, PermissionError, UnicodeError):
+                continue
+            if html and fits(html, entry["merkmal"]):
+                return final
+            break
+    return None
 
 
 class Site:
@@ -171,15 +155,11 @@ def check(club, today):
 def main():
     today = dt.date.today()
     clubs = json.loads((ROOT / "docs" / "vereine.json").read_text("utf-8"))["vereine"]
-    verband = Site(2.0)
-    for region in dict.fromkeys(c["bezirk"] for c in clubs):
-        cards = websites(verband.get(f"https://boxen-babv.de/bezirke-vereine/{region.lower()}")[0])
-        mine = [c for c in clubs if c["bezirk"] == region]
-        for c in mine:
-            name = match(c["name"], cards)
-            c["gelistet"], c["website"] = bool(name), cards.get(name)
-        print(f"{region}: {len(cards)} Karten, {sum(c['gelistet'] for c in mine)}/{len(mine)} zugeordnet, "
-              f"{sum(bool(c['website']) for c in mine)} mit Website. Ohne Zuordnung: {[c['name'] for c in mine if not c['gelistet']]}")
+    known = json.loads((ROOT / "data" / "vereine-adressen.json").read_text("utf-8"))
+    entries = [known.get(c["url"].rsplit("=", 1)[1], {"adressen": [], "merkmal": []}) for c in clubs]
+    with ThreadPoolExecutor(12) as pool:
+        for c, url in zip(clubs, pool.map(find_website, entries)):
+            c["website"] = url
     with ThreadPoolExecutor(8) as pool:
         results = list(pool.map(lambda c: check(c, today), clubs))
     OUT.write_text(json.dumps({"stand": today.isoformat(), "vereine": results}, ensure_ascii=False, indent=1) + "\n", "utf-8")

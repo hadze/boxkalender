@@ -79,11 +79,8 @@ def test_zweiter_versuch(monkeypatch):
 def test_vereinsseiten():
     import datetime as dt
     import vereine
-    karten = vereine.websites('''<div class="card"><strong>BC Muster</strong><br><a href="mailto:x@gmx.de">x</a> <a href="http://www.bc-muster.de">www</a></div>
-      <div class="card"><strong>TV 1860 Beispiel</strong><br><a href="mailto:info@tv-beispiel.de">m</a></div>
-      <div class="card"><strong>SV Ohne</strong><br><a href="mailto:y@web.de">y</a></div>''')
-    assert karten == {"BC Muster": "http://www.bc-muster.de", "TV 1860 Beispiel": "https://tv-beispiel.de/", "SV Ohne": None}
-    assert vereine.match("Turnverein 1860 Beispiel e.V.", karten) == "TV 1860 Beispiel"
+    assert vereine.fits("<title>BC Muster</title>Unser Verein in Musterstadt", ["musterstadt"])
+    assert not vereine.fits("<title>Musterstadt</title>Diese Domain steht zum Verkauf, Verein", ["musterstadt"])
     text = "Boxabend am 12.03.2027 Info 0911 1234567, alt 01.02.2020 und Sparring 5. Juni 2027"
     hits = vereine.dates(text, dt.date(2026, 12, 23))
     assert list(hits) == ["2027-03-12", "2027-06-05"] and "1234567" not in hits["2027-03-12"]

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scraper/vereine.py", ".github/workflows/vereine.yml"]
+    paths: ["scraper/vereine.py", "data/vereine-adressen.json", ".github/workflows/vereine.yml"]
 permissions:
   contents: write
 jobs:
