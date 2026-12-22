@@ -4,6 +4,7 @@ Web-App für den iPhone-Homescreen mit Boxterminen rund um Nürnberg. Kein Build
 
 - `docs/` ist die App und wird 1:1 auf GitHub Pages veröffentlicht (`index.html`, `style.css`, `app.js`, `sw.js`).
 - `docs/events.json` und `data/found.json` entstehen automatisch. Nie von Hand ändern.
+- `docs/vereine.json` ist die Vereinsliste des Bayerischen Boxverbands.
 - `data/quellen.json` enthält Suchbegriffe und Seiten für die tägliche Websuche.
 - `data/manual.json` enthält eigene Termine.
 - `scraper/` holt die Termine (Python). `run.py` ist der Einstieg.

@@ -1,19 +1,5 @@
 [
  {
-  "id": "web:2027-01-23:champions fight night",
-  "start": "2027-01-23",
-  "end": null,
-  "time": "18:00",
-  "title": "Champions Fight Night",
-  "kind": "Profi-Gala mit Robin Krasniqi",
-  "type": "profi",
-  "venue": "BMW Park",
-  "city": "München",
-  "code": "",
-  "source": "Web",
-  "url": "https://www.eventim.de/city/muenchen-11/sport-3/"
- },
- {
   "id": "web:2027-01-16:boxen live profi fightnight",
   "start": "2027-01-16",
   "end": null,
@@ -28,6 +14,34 @@
   "url": "https://www.boxsport-harz.de/"
  },
  {
+  "id": "web:2027-01-23:champions fight night",
+  "start": "2027-01-23",
+  "end": null,
+  "time": "18:00",
+  "title": "Champions Fight Night",
+  "kind": "Profi-Gala mit Robin Krasniqi",
+  "type": "profi",
+  "venue": "BMW Park",
+  "city": "München",
+  "code": "",
+  "source": "Web",
+  "url": "https://www.eventim.de/city/muenchen-11/sport-3/"
+ },
+ {
+  "id": "web:2027-02-04:art of boxing cup 2027",
+  "start": "2027-02-04",
+  "end": "2027-02-07",
+  "time": null,
+  "title": "Art of Boxing Cup 2027",
+  "kind": "Internationales Amateurturnier, U17, U19 und Elite",
+  "type": "kampf",
+  "venue": "Wächtersbacher Str. 80",
+  "city": "Frankfurt am Main",
+  "code": "",
+  "source": "Web",
+  "url": "https://boxerbase.com/de/e/smUFYGyz3aoF"
+ },
+ {
   "id": "web:2027-02-13:max-schmeling-gedenk-fight",
   "start": "2027-02-13",
   "end": null,
@@ -39,7 +53,7 @@
   "city": "Erfurt",
   "code": "",
   "source": "Web",
-  "url": "https://www.boxsport-harz.de/"
+  "url": "https://www.thueringer-boxverband.de/veranstaltungen/2980769/2027/02/13/max-schmeling-gedenk-fight.html"
  },
  {
   "id": "web:2027-02-13:paradise fight gala vol. 1",
@@ -81,7 +95,7 @@
   "city": "Sömmerda",
   "code": "",
   "source": "Web",
-  "url": "https://www.boxsport-harz.de/"
+  "url": "https://www.thueringer-boxverband.de/veranstaltungen/2914626/2027/03/13/36.-thueringer-meisterschaft-im-boxen"
  },
  {
   "id": "web:2027-04-17:auswahl bayern gegen bc innsbruck",
@@ -98,6 +112,48 @@
   "url": "https://www.bc-innsbruck.com/termine/"
  },
  {
+  "id": "web:2027-04-24:force et honneur vi",
+  "start": "2027-04-24",
+  "end": null,
+  "time": "17:00",
+  "title": "Force et Honneur VI",
+  "kind": "Kampfsportgala mit Boxen, K1 und MMA",
+  "type": "kampf",
+  "venue": "Georg-Hänfling-Halle",
+  "city": "Eckental",
+  "code": "",
+  "source": "Web",
+  "url": "https://www.marktspiegel.de/event/landkreis-erlangen-hoechstadt"
+ },
+ {
+  "id": "web:2027-04-24:dietzenbacher boxnacht",
+  "start": "2027-04-24",
+  "end": null,
+  "time": null,
+  "title": "Dietzenbacher Boxnacht",
+  "kind": "Boxnacht mit Nachwuchstalenten",
+  "type": "kampf",
+  "venue": "Capitol",
+  "city": "Dietzenbach",
+  "code": "",
+  "source": "Web",
+  "url": "https://www.dietzenbach.de/Kultur-Freizeit/Kultur/Veranstaltungsreihen/Dietzenbacher-Boxnacht/"
+ },
+ {
+  "id": "web:2027-06-12:ring of fire 24",
+  "start": "2027-06-12",
+  "end": null,
+  "time": "18:30",
+  "title": "Ring of Fire 24",
+  "kind": "Boxgala",
+  "type": "kampf",
+  "venue": "Bürgerhaus",
+  "city": "Unterschleißheim",
+  "code": "",
+  "source": "Web",
+  "url": "https://ringoffire-tickets.com/"
+ },
+ {
   "id": "web:2027-09-05:bc köfering gegen bc innsbruck",
   "start": "2027-09-05",
   "end": null,
@@ -110,6 +166,20 @@
   "code": "",
   "source": "Web",
   "url": "https://www.bc-innsbruck.com/termine/"
+ },
+ {
+  "id": "web:2027-10-02:force et honneur vii",
+  "start": "2027-10-02",
+  "end": null,
+  "time": "17:00",
+  "title": "Force et Honneur VII",
+  "kind": "Kampfsportgala, Boxen noch nicht bestätigt",
+  "type": "kampf",
+  "venue": "Georg-Hänfling-Halle",
+  "city": "Eckental",
+  "code": "",
+  "source": "Web",
+  "url": "https://www.marktspiegel.de/event/landkreis-erlangen-hoechstadt"
  },
  {
   "id": "web:2027-11-20:pugilist boxnacht",

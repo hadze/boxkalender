@@ -5,13 +5,11 @@ const FILTERS = [
   ["kampf", "Amateurkämpfe", ["kampf"]], ["profi", "Profi", ["profi"]], ["sparring", "Sparring", ["sparring"]],
   ["lehrgang", "Lehrgänge und Seminare", ["lehrgang", "seminar"]], ["trainer", "Trainer", ["trainer"]],
   ["verband", "Verband", ["verband", "sonstiges"]]];
-const CLUBS = [
+const GYMS = [
   ["Boxsportverein Olympia Nürnberg", "Fürther Str. 212, Nürnberg", "https://www.boxen-nürnberg.de/", "Website"],
   ["Boxzentrum Nürnberg", "Nimrodstr. 10, Nürnberg", "https://www.instagram.com/boxzentrum/", "Instagram"],
   ["WestEnd Boxing", "Nürnberg", "https://www.instagram.com/westend_boxing/", "Instagram"],
-  ["Boxclub Almaz", "Rothenburger Str. 245, Nürnberg", "https://www.instagram.com/almazboxclub/", "Instagram"],
-  ["BC Weißenburg", "Voltzstr. 38, Weißenburg", "https://www.google.com/search?q=BC+Wei%C3%9Fenburg+Boxen", "Suchen"],
-  ["Alle Vereine in Mittelfranken", "Liste des Bayerischen Boxverbands", "https://boxen-babv.de/bezirke-vereine/mittelfranken", "Zur Liste"]];
+  ["Boxclub Almaz", "Rothenburger Str. 245, Nürnberg", "https://www.instagram.com/almazboxclub/", "Instagram"]];
 
 const store = {
   get(key, fallback) { try { return JSON.parse(localStorage.getItem("box_" + key)) ?? fallback; } catch { return fallback; } },
@@ -114,7 +112,23 @@ document.querySelector("nav").onclick = ev => {
   document.querySelectorAll("nav button").forEach(x => {
     x.setAttribute("aria-pressed", x === b); $("view-" + x.dataset.view).hidden = x !== b; });
 };
-$("clubs").innerHTML = CLUBS.map(([name, info, url, label]) => `<div class="club"><b>${esc(name)}</b><span>${esc(info)}</span><a class="link" href="${url}" target="_blank" rel="noopener">${label}</a></div>`).join("");
+$("gyms").innerHTML = GYMS.map(([name, info, url, label]) => `<div class="club"><b>${esc(name)}</b><span>${esc(info)}</span><a class="link" href="${url}" target="_blank" rel="noopener">${label}</a></div>`).join("");
+
+/* Vereinsliste, nach Bezirk gruppiert und durchsuchbar */
+let clubs = [];
+function renderClubs() {
+  const query = $("clubsearch").value.trim().toLowerCase();
+  const hits = clubs.filter(c => `${c.name} ${c.bezirk}`.toLowerCase().includes(query));
+  $("count-clubs").textContent = hits.length;
+  $("clubs").innerHTML = [...new Set(hits.map(c => c.bezirk))].map(region => {
+    const list = hits.filter(c => c.bezirk === region);
+    return `<details class="panel"${query || region === "Mittelfranken" ? " open" : ""}><summary>${esc(region)} <small>${list.length}</small></summary>
+      ${list.map(c => `<a class="row-link" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>`).join("")}</details>`;
+  }).join("") || '<p class="empty">Kein Verein gefunden.</p>';
+}
+$("clubsearch").oninput = renderClubs;
+fetch("vereine.json", {cache: "no-cache"}).then(r => r.json()).then(d => { clubs = d.vereine; renderClubs(); })
+  .catch(() => { $("clubs").innerHTML = '<p class="empty">Vereinsliste konnte nicht geladen werden.</p>'; });
 
 /* Wunsch: Die Adresse name.github.io/repo/ verrät, zu welchem Repo die App gehört */
 const repo = location.hostname.endsWith(".github.io") ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : "hadze/boxkalender";

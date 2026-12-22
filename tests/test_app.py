@@ -60,6 +60,16 @@ def test_details(page):
     assert not page.locator("#sheet").is_visible()
 
 
+def test_vereine(page):
+    page.get_by_role("button", name="Vereine", exact=True).click()
+    page.wait_for_selector("#clubs details")
+    assert page.locator("#clubs details").count() == 7
+    page.locator("#clubsearch").fill("regensburg")
+    assert page.locator("#clubs .row-link").count() == 4
+    page.locator("#clubsearch").fill("gibtsnicht")
+    assert "Kein Verein" in page.locator("#clubs").inner_text()
+
+
 def test_wunsch(page):
     page.evaluate("window.open = url => { window.opened = url }")
     page.get_by_role("button", name="Wunsch", exact=True).click()
