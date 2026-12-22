@@ -74,3 +74,13 @@ def test_zweiter_versuch(monkeypatch):
     antworten = [Antwort("<title>Wartung</title>"), Antwort(HTML)]
     monkeypatch.setattr(babv.requests, "get", lambda *a, **k: antworten.pop(0))
     assert len(babv.fetch(pause=0)) == 28
+
+
+def test_vereinsseiten():
+    import datetime as dt
+    import vereine
+    profil = '<a href="https://www.boxen-babv.de/">Website des BABV</a><a href="mailto:a@b.de">a@b.de</a><a href="http://www.box-club-fcn.de">www.box-club-fcn.de</a>'
+    assert vereine.website(profil) == "http://www.box-club-fcn.de"
+    text = "Boxabend am 12.03.2027 Info 0911 1234567, alt 01.02.2020 und Sparring 5. Juni 2027"
+    hits = vereine.dates(text, dt.date(2026, 12, 23))
+    assert list(hits) == ["2027-03-12", "2027-06-05"] and "1234567" not in hits["2027-03-12"]

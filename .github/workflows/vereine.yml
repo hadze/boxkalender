@@ -1,0 +1,29 @@
+name: Vereinsseiten prüfen
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scraper/vereine.py", ".github/workflows/vereine.yml"]
+permissions:
+  contents: write
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python scraper/vereine.py
+      - run: |
+          git config user.name "boxkalender-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/vereine-check.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Vereinsseiten geprüft"
+          git pull --rebase origin main
+          git push origin HEAD:main
