@@ -1,0 +1,132 @@
+name: Wunsch einbauen
+on:
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  # Issues von Fremden sofort schließen und sperren
+  fremde:
+    if: github.event.issue.user.login != github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NR: ${{ github.event.issue.number }}
+    steps:
+      - run: |
+          gh issue close "$NR" --reason "not planned" --comment "Dieses Projekt ist privat genutzt und nimmt keine Wünsche von außen an."
+          gh issue lock "$NR"
+
+  # Claude baut. Heraus kommt nur ein Patch, gepusht wird erst nach den Tests im nächsten Job.
+  bauen:
+    # Nur Wünsche vom Besitzer des Repos, sonst könnte jeder die App umbauen
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Wunsch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: |
+          pip install -r requirements.txt -r requirements-test.txt
+          playwright install --with-deps chromium
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          claude_args: --max-turns 60 --allowedTools "Read,Edit,Write,Glob,Grep,Bash(python -m pytest:*)"
+          prompt: |
+            Baue den folgenden Wunsch in diese App ein. Halte dich an CLAUDE.md, ergänze einen
+            passenden Test und lass am Ende "python -m pytest -q" laufen, bis alles grün ist.
+            Nicht committen und nichts unter .github ändern.
+
+            ${{ github.event.issue.title }}
+            ${{ github.event.issue.body }}
+      - run: |
+          git add -A
+          git diff --cached --binary ${{ github.sha }} -- . ':!.github' > "$RUNNER_TEMP/wunsch.patch"
+          test -s "$RUNNER_TEMP/wunsch.patch" || { echo "::error::Claude hat nichts geändert"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wunsch
+          path: ${{ runner.temp }}/wunsch.patch
+
+  testen:
+    needs: bauen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: wunsch
+          path: ${{ runner.temp }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: |
+          git apply --3way "$RUNNER_TEMP/wunsch.patch"
+          pip install -r requirements.txt -r requirements-test.txt
+          playwright install --with-deps chromium
+          python -m pytest -q
+
+  uebernehmen:
+    needs: testen
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: wunsch
+          path: ${{ runner.temp }}
+      - run: |
+          git config user.name "boxkalender-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git apply --3way --index "$RUNNER_TEMP/wunsch.patch"
+          git commit -m "Wunsch #${{ github.event.issue.number }} eingebaut"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  veroeffentlichen:
+    needs: uebernehmen
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/veroeffentlichen.yml
+
+  melden:
+    needs: [bauen, testen, uebernehmen, veroeffentlichen]
+    if: ${{ always() && needs.bauen.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NR: ${{ github.event.issue.number }}
+      LAUF: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - if: needs.veroeffentlichen.result == 'success'
+        run: gh issue close "$NR" --comment "Ist live. App einmal schließen und neu öffnen."
+      - if: needs.veroeffentlichen.result != 'success'
+        run: gh issue comment "$NR" --body "Hat nicht geklappt, die App läuft unverändert weiter. Details - $LAUF"

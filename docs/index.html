@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boxkalender Franken</title>
+<meta name="theme-color" content="#EEF1F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E131B" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Boxkalender">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="ropes" aria-hidden="true"></div>
+    <h1>Boxkalender <span>Franken</span></h1>
+    <p class="stand" id="stand">Lade Termine …</p>
+  </header>
+
+  <nav>
+    <button type="button" data-view="termine" aria-pressed="true">Termine</button>
+    <button type="button" data-view="vereine" aria-pressed="false">Vereine</button>
+    <button type="button" data-view="wunsch" aria-pressed="false">Wunsch</button>
+  </nav>
+
+  <section id="view-termine">
+    <div class="panel">
+      <div class="row"><label for="radius">Radius ab <span id="origin">Nürnberg</span></label><output id="km" for="radius">50 km</output></div>
+      <input type="range" id="radius" min="10" max="300" step="5">
+      <div class="chips" id="chips"></div>
+      <button class="link" id="loc" type="button">Meinen Standort nehmen</button>
+    </div>
+    <h2>Im Radius <small id="count-in"></small></h2>
+    <div class="list" id="in"></div>
+    <h2>Weiter weg <small id="count-out"></small></h2>
+    <div class="list" id="out"></div>
+    <p class="note">Entfernungen sind Luftlinie. Termine mit dem Hinweis "Web" hat eine KI gefunden, also vor dem Hinfahren kurz bei der Quelle prüfen.</p>
+  </section>
+
+  <section id="view-vereine" hidden><div class="panel" id="clubs"></div></section>
+
+  <section id="view-wunsch" hidden>
+    <form class="panel" id="wish">
+      <label for="wishtext">Was soll die App können?</label>
+      <textarea id="wishtext" rows="5" maxlength="1500" required placeholder="Tippen oder über das Mikrofon der Tastatur einsprechen"></textarea>
+      <button class="primary" type="submit">Weiter zu GitHub</button>
+      <p class="note">Auf GitHub nur noch absenden. Claude baut den Wunsch ein, testet ihn und veröffentlicht die neue Version. Wünsche sind dort öffentlich lesbar.</p>
+      <a class="link" id="wishlist" target="_blank" rel="noopener">Bisherige Wünsche ansehen</a>
+    </form>
+  </section>
+</main>
+
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
