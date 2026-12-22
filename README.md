@@ -21,6 +21,10 @@ Ohne Schritt 3 laufen App und Verbandstermine trotzdem. Es fehlen dann Websuche 
   die neue Version geht live und das Issue wird geschlossen. Schlägt etwas fehl, bleibt die alte Version online.
 - Nur Issues vom Besitzer des Repos lösen einen Umbau aus. Issues von anderen werden automatisch geschlossen und gesperrt.
 
+## Wo gesucht wird
+
+`data/quellen.json` enthält Suchbegriffe und Seiten für die Websuche. Einfach Zeilen ergänzen oder löschen.
+
 ## Eigene Termine
 
 In `data/manual.json` eintragen, zum Beispiel für Sparring von Instagram:
