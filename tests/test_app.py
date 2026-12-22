@@ -82,18 +82,25 @@ def test_wunsch(page):
 def test_hell_dunkel(page):
     farbe = lambda: page.evaluate("getComputedStyle(document.body).backgroundColor")
     hell, dunkel = "rgb(238, 241, 245)", "rgb(14, 19, 27)"
-    knopf = page.locator("#theme")
+    waehle = lambda name: page.locator(f"#theme [data-theme-option={name}]").click()
+    gewaehlt = lambda: page.locator("#theme [aria-pressed=true]").get_attribute("data-theme-option")
     page.emulate_media(color_scheme="dark")
-    assert knopf.inner_text() == "Automatisch" and farbe() == dunkel
-    knopf.click()
-    assert knopf.inner_text() == "Hell" and farbe() == hell
+    assert gewaehlt() == "auto" and farbe() == dunkel
+    waehle("light")
+    assert farbe() == hell
     page.reload()  # Auswahl bleibt erhalten
-    assert knopf.inner_text() == "Hell" and farbe() == hell
+    assert gewaehlt() == "light" and farbe() == hell
     page.emulate_media(color_scheme="light")
-    knopf.click()
-    assert knopf.inner_text() == "Dunkel" and farbe() == dunkel
-    knopf.click()
-    assert knopf.inner_text() == "Automatisch" and farbe() == hell
+    waehle("dark")
+    assert farbe() == dunkel
+    waehle("auto")
+    assert farbe() == hell
+
+
+def test_icons():
+    html, manifest = (DOCS / "index.html").read_text("utf-8"), json.loads((DOCS / "manifest.json").read_text("utf-8"))
+    assert "logo-180.png" in html and (DOCS / "logo-180.png").exists()
+    assert all((DOCS / i["src"]).exists() for i in manifest["icons"])
 
 
 def test_passt_aufs_iphone(page):

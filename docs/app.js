@@ -88,19 +88,16 @@ function openSheet(e) {
 }
 
 /* Darstellung: Automatisch folgt dem iPhone, sonst fest hell oder dunkel */
-const THEMES = {auto: "Automatisch", light: "Hell", dark: "Dunkel"};
-let theme = THEMES[store.get("theme", "auto")] ? store.get("theme", "auto") : "auto";
+let theme = ["light", "dark"].includes(store.get("theme", "auto")) ? store.get("theme", "auto") : "auto";
 const themeColors = [...document.querySelectorAll('meta[name="theme-color"]')].map(m => [m, m.content]);
 function applyTheme() {
   if (theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = theme;
   themeColors.forEach(([m, own]) => { m.content = theme === "auto" ? own : themeColors[theme === "dark" ? 1 : 0][1]; });
-  $("theme").textContent = THEMES[theme];
-  $("theme").setAttribute("aria-label", `Darstellung: ${THEMES[theme]}. Tippen zum Wechseln`);
+  document.querySelectorAll("#theme button").forEach(b => b.setAttribute("aria-pressed", b.dataset.themeOption === theme));
 }
-$("theme").onclick = () => {
-  const keys = Object.keys(THEMES);
-  theme = keys[(keys.indexOf(theme) + 1) % keys.length];
-  store.set("theme", theme); applyTheme();
+$("theme").onclick = ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  theme = b.dataset.themeOption; store.set("theme", theme); applyTheme();
 };
 applyTheme();
 
@@ -164,7 +161,7 @@ async function load() {
     if (!r.ok) throw new Error(r.status);
     data = await r.json();
     const updated = new Date(data.updated), old = Date.now() - updated > 48 * 36e5;
-    $("stand").textContent = `Stand ${updated.toLocaleString("de-DE", {day: "numeric", month: "long", hour: "2-digit", minute: "2-digit"})}`
+    $("stand").textContent = `Stand ${updated.toLocaleString("de-DE", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"})}`
       + (old ? ", seit über 2 Tagen nicht aktualisiert" : data.status?.babv?.ok === false ? ", Verbandsseite war nicht erreichbar" : "");
     $("stand").classList.toggle("old", old);
   } catch {
