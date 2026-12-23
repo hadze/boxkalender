@@ -75,12 +75,18 @@ function ics(e) {
     `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`, `DTSTART${from}`, `DTEND${to}`, `SUMMARY:${text(e.title)}`,
     `LOCATION:${text(place(e))}`, `DESCRIPTION:${text([e.kind, e.url].filter(Boolean).join("\n"))}`, "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
 }
+/* Nachricht für WhatsApp, mit Hinweis auf die App */
+function shareText(e) {
+  return [`🥊 *${e.title}*`, e.kind, `📅 ${when(e)}`, `📍 ${place(e) || "online"}`, e.url && `Infos: ${e.url}`, "",
+    `Gefunden im Boxkalender Franken: ${location.origin + location.pathname}`].filter(x => x || x === "").join("\n");
+}
 function openSheet(e) {
   const facts = [["Art", e.kind], ["Wann", when(e)], ["Wo", place(e) || "online"], ["Kurs-Nr.", e.code]].filter(f => f[1]);
   $("sheet").innerHTML = `${tags(e)}<h3 id="sheet-title">${esc(e.title)}</h3>
     <dl>${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
     <div class="actions">
       ${e.url ? `<a class="primary" href="${esc(e.url)}" target="_blank" rel="noopener">${e.source === "BABV" ? "Beim Verband ansehen" : "Zur Quelle"}</a>` : ""}
+      <a class="button" href="https://wa.me/?text=${encodeURIComponent(shareText(e))}" target="_blank" rel="noopener">Per WhatsApp schicken</a>
       <a class="button" href="data:text/calendar;charset=utf-8,${encodeURIComponent(ics(e))}" download="boxtermin.ics">In meinen Kalender</a>
       ${e.city ? `<a class="button" href="https://maps.apple.com/?q=${encodeURIComponent(place(e))}" target="_blank" rel="noopener">Route in Karten</a>` : ""}
       <button class="button" type="button" data-close>Schließen</button></div>`;

@@ -4,6 +4,7 @@ import functools
 import http.server
 import json
 import threading
+import urllib.parse
 from pathlib import Path
 
 import pytest
@@ -58,6 +59,14 @@ def test_details(page):
     assert "BEGIN%3AVCALENDAR" in page.get_by_text("In meinen Kalender").get_attribute("href")
     page.get_by_text("Schließen").click()
     assert not page.locator("#sheet").is_visible()
+
+
+def test_whatsapp(page):
+    page.locator("#out .event").first.click()
+    url = urllib.parse.urlparse(page.get_by_text("Per WhatsApp schicken").get_attribute("href"))
+    text = urllib.parse.parse_qs(url.query)["text"][0]
+    assert url.netloc == "wa.me" and "*Fern*" in text and "19:00 Uhr" in text and "Halle, München" in text
+    assert "Gefunden im Boxkalender Franken: http" in text.splitlines()[-1]
 
 
 def test_vereine(page):
