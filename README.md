@@ -31,7 +31,7 @@ In `data/manual.json` eintragen, zum Beispiel für Sparring von Instagram:
 
 ```json
 [{"title": "Offenes Sparring", "start": "2027-01-17", "time": "14:00", "type": "sparring",
-  "kind": "Sparring", "venue": "Boxzentrum", "city": "Nürnberg", "url": "https://www.instagram.com/boxzentrum/"}]
+  "kind": "Sparring", "venue": "Boxzentrum", "city": "Nürnberg", "url": "https://www.instagram.com/mixfight.gym/"}]
 ```
 
 ## Zurückdrehen

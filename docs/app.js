@@ -7,7 +7,7 @@ const FILTERS = [
   ["verband", "Verband", ["verband", "sonstiges"]]];
 const GYMS = [
   ["Boxsportverein Olympia Nürnberg", "Fürther Str. 212, Nürnberg", "https://www.boxen-nürnberg.de/", "Website"],
-  ["Boxzentrum Nürnberg", "Nimrodstr. 10, Nürnberg", "https://www.instagram.com/boxzentrum/", "Instagram"],
+  ["Boxzentrum Nürnberg", "Nimrodstr. 10, Nürnberg", "https://www.instagram.com/mixfight.gym/", "Instagram"],
   ["WestEnd Boxing", "Nürnberg", "https://www.instagram.com/westend_boxing/", "Instagram"],
   ["Boxclub Almaz", "Rothenburger Str. 245, Nürnberg", "https://www.instagram.com/almazboxclub/", "Instagram"]];
 
