@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:39+00:00",
+ "updated": "2026-12-24T11:40+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -7,7 +7,7 @@
  },
  "status": {
   "babv": {
-   "ok": false
+   "ok": true
   },
   "web": {
    "ok": false
@@ -303,22 +303,6 @@
    "lon": 11.59
   },
   {
-   "id": "babv:27-BABV UWV U17-DM:2027-04-10",
-   "start": "2027-04-10",
-   "end": "2027-04-12",
-   "time": null,
-   "title": "UWV U17-DM",
-   "kind": "LSP Vorbereitungslehrgang",
-   "type": "lehrgang",
-   "venue": "BC Weißenburg",
-   "city": "Weißenburg",
-   "code": "27-BABV UWV U17-DM",
-   "source": "BABV",
-   "url": "https://boxen-babv.de/termine",
-   "lat": 49.0306,
-   "lon": 10.9719
-  },
-  {
    "id": "babv:27-BABV BABV_K27.15.1:2027-04-10",
    "start": "2027-04-10",
    "end": "2027-04-11",
@@ -333,6 +317,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 48.5372,
    "lon": 12.1522
+  },
+  {
+   "id": "babv:27-BABV UWV U17-DM:2027-04-10",
+   "start": "2027-04-10",
+   "end": "2027-04-12",
+   "time": null,
+   "title": "UWV U17-DM",
+   "kind": "LSP Vorbereitungslehrgang",
+   "type": "lehrgang",
+   "venue": "BC Weißenburg",
+   "city": "Weißenburg",
+   "code": "27-BABV UWV U17-DM",
+   "source": "BABV",
+   "url": "https://boxen-babv.de/termine",
+   "lat": 49.0306,
+   "lon": 10.9719
   },
   {
    "id": "babv:27-BABV/FM2027:2027-04-10",
