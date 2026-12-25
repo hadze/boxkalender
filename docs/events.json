@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:40+00:00",
+ "updated": "2026-12-25T11:38+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -303,22 +303,6 @@
    "lon": 11.59
   },
   {
-   "id": "babv:27-BABV BABV_K27.15.1:2027-04-10",
-   "start": "2027-04-10",
-   "end": "2027-04-11",
-   "time": null,
-   "title": "Qualifikationslehrgang U15-DM",
-   "kind": "Qualifizierungslehrgang DM",
-   "type": "lehrgang",
-   "venue": "BC Bavaria Landshut",
-   "city": "Landshut",
-   "code": "27-BABV BABV_K27.15.1",
-   "source": "BABV",
-   "url": "https://boxen-babv.de/termine",
-   "lat": 48.5372,
-   "lon": 12.1522
-  },
-  {
    "id": "babv:27-BABV UWV U17-DM:2027-04-10",
    "start": "2027-04-10",
    "end": "2027-04-12",
@@ -333,6 +317,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 49.0306,
    "lon": 10.9719
+  },
+  {
+   "id": "babv:27-BABV BABV_K27.15.1:2027-04-10",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "time": null,
+   "title": "Qualifikationslehrgang U15-DM",
+   "kind": "Qualifizierungslehrgang DM",
+   "type": "lehrgang",
+   "venue": "BC Bavaria Landshut",
+   "city": "Landshut",
+   "code": "27-BABV BABV_K27.15.1",
+   "source": "BABV",
+   "url": "https://boxen-babv.de/termine",
+   "lat": 48.5372,
+   "lon": 12.1522
   },
   {
    "id": "babv:27-BABV/FM2027:2027-04-10",
