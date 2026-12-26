@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:38+00:00",
+ "updated": "2026-12-26T11:04+00:00",
  "home": {
   "name": "Nürnberg",
   "lat": 49.454,
@@ -86,7 +86,7 @@
    "title": "Bezirkstag MFR 2027",
    "kind": "Sitzungen/Tagungen",
    "type": "verband",
-   "venue": "Pizzeria Paparazzi",
+   "venue": "1.FC Nürnberg",
    "city": "Nürnberg",
    "code": "27-BABV-Tagung 20",
    "source": "BABV",
@@ -303,22 +303,6 @@
    "lon": 11.59
   },
   {
-   "id": "babv:27-BABV UWV U17-DM:2027-04-10",
-   "start": "2027-04-10",
-   "end": "2027-04-12",
-   "time": null,
-   "title": "UWV U17-DM",
-   "kind": "LSP Vorbereitungslehrgang",
-   "type": "lehrgang",
-   "venue": "BC Weißenburg",
-   "city": "Weißenburg",
-   "code": "27-BABV UWV U17-DM",
-   "source": "BABV",
-   "url": "https://boxen-babv.de/termine",
-   "lat": 49.0306,
-   "lon": 10.9719
-  },
-  {
    "id": "babv:27-BABV BABV_K27.15.1:2027-04-10",
    "start": "2027-04-10",
    "end": "2027-04-11",
@@ -333,6 +317,22 @@
    "url": "https://boxen-babv.de/termine",
    "lat": 48.5372,
    "lon": 12.1522
+  },
+  {
+   "id": "babv:27-BABV UWV U17-DM:2027-04-10",
+   "start": "2027-04-10",
+   "end": "2027-04-12",
+   "time": null,
+   "title": "UWV U17-DM",
+   "kind": "LSP Vorbereitungslehrgang",
+   "type": "lehrgang",
+   "venue": "BC Weißenburg",
+   "city": "Weißenburg",
+   "code": "27-BABV UWV U17-DM",
+   "source": "BABV",
+   "url": "https://boxen-babv.de/termine",
+   "lat": 49.0306,
+   "lon": 10.9719
   },
   {
    "id": "babv:27-BABV/FM2027:2027-04-10",
